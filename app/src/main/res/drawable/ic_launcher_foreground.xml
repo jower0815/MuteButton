@@ -1,0 +1,4 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Preserve the original 3:2 artwork and keep the mark inside the adaptive safe area. -->
+    <item android:width="108dp" android:height="72dp" android:gravity="center" android:drawable="@drawable/logo_mute" />
+</layer-list>

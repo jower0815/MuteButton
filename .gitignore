@@ -1,0 +1,10 @@
+.gradle/
+.gradle-user/
+.tools/
+.idea/
+local.properties
+**/build/
+*.iml
+signing/private/
+*.jks
+*.keystore

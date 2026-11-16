@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="start_instructions">Tippen: Ton an / Ton aus\nZiehen: Button verschieben\n1 Sekunde halten: beenden\n\nErlaube einmalig die Anzeige über anderen Apps. Klingelton, Wecker und Telefonate bleiben unverändert.</string>
+    <string name="start_button">Mute Button starten</string>
+    <string name="settings_button">Einstellungen</string>
+</resources>

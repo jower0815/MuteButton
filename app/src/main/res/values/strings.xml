@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="start_instructions">Tap: mute / unmute media\nDrag: move the button\nHold for 1 second: stop\n\nAllow the app to appear on top of other apps once. Ringtones, alarms and phone calls remain unchanged.</string>
+    <string name="start_button">Start Mute Button</string>
+    <string name="settings_button">Settings</string>
+</resources>
