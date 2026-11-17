@@ -20,12 +20,14 @@ Die Oberfläche ist auf Deutsch und Englisch verfügbar und richtet sich nach de
 
 Voraussetzung: **Android 8.0 oder neuer**.
 
-1. Die aktuelle APK herunterladen.
+1. Die aktuelle [MuteButton-APK herunterladen](https://github.com/jower0815/MuteButton/releases/latest/download/MuteButton.apk).
 2. Die APK auf dem Handy öffnen. Falls Android nachfragt, die Installation aus dieser Quelle erlauben.
 3. MuteButton starten und die Berechtigung zum Anzeigen über anderen Apps erteilen.
 4. Auf **„Mute Button starten“** tippen.
 
 Die Benachrichtigungsberechtigung ist optional. Über die Benachrichtigung lässt sich der laufende Button ebenfalls schließen.
+
+Das Repository ist derzeit privat. Für den Download ist ein GitHub-Konto mit Zugriff auf dieses Repository erforderlich.
 
 ## Datenschutz
 
